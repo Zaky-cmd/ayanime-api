@@ -1,3 +1,4 @@
+
 # Anime Scraper API Engine
 
 Node.js REST API that scrapes public anime information from multiple Indonesian anime websites and exposes a unified JSON API.
@@ -274,3 +275,6 @@ Tests may fail if a target site is unavailable, blocked, or changed its markup. 
 - Respect each site's terms, robots rules, and rate limits.
 - Use for personal/educational integration experiments.
 - Do not use this project to bypass protections or redistribute copyrighted media.
+
+# ayanime-api
+>>>>>>> 12b5d6837ec71a2c883d9a480e96f0502c8fb1a9
